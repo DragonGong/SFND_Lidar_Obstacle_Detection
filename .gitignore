@@ -1,0 +1,29 @@
+# Build directories
+build/
+src/build/
+src/quiz/*/build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*/CMakeCache.txt
+*/CMakeFiles/
+
+# Executables and objects
+*.out
+*.o
+quizCluster
+quizRansac
+a.out
+
+# Temp directories
+tmp/
+
+# Editor / OS files (optional but recommended)
+.DS_Store
+.vscode/
+*.swp
+
+src/sensors/data

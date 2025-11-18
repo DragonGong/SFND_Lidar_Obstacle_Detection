@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_environment_FILE /Users/mac/data/workspace/course/新能源汽车/实验代码/SFND_Lidar_Obstacle_Detection-master/environment)
+set(__QT_DEPLOY_TARGET_environment_TYPE EXECUTABLE)
